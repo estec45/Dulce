@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Dulce</title>
+    <link rel="stylesheet" href="styles.css">
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" href="adwaitlogo.jpg" type="image/jpg">
+</head>
+
+<body>
+    <div class="particles" id="particles"></div>
+    <!--Parte 1-->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="typewriter" id="typewriter">Happy Birthday Dulce❤️</h1>
+            <p class="subtitle fade-in">Hoy celebramos a una persona única, fuerte y llena de luz 💕</p> 
+            <div class="floating-hearts">
+                <div class="heart">❤️</div>
+                <div class="heart">💖</div>
+                <div class="heart">💓</div>
+                <div class="heart">❣️</div>
+                <div class="heart">💗</div>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('gallery')">
+                Comencemos a celebrar 🎉
+            </button>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+    
+    <!--Parte 2-->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="photo-card" data-aos="fade-up" data-delay="100">
+                    <div class="photo-container">
+                        <img src="img/Imagen 1.png" 
+                            alt="Beautiful moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Contigo todo es más divertido</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="200">
+                    <div class="photo-container">
+                        <img src="img/Imagen 2.jpeg"
+                            alt="Sweet memory">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Nunca cambies, eres perfecta así</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="300">
+                    <div class="photo-container">
+                        <img src="img/Imagen 3.jpeg" 
+                            alt="Happy times">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Eres ese apoyo que nunca falla</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="400">
+                    <div class="photo-container">
+                        <img src="img/Imagen 4.jpeg" 
+                            alt="Love moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Nuestra amistad es de las mejores cosas que tengo</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="500">
+                    <div class="photo-container">
+                        <img src="img/Imagen 5.jpeg" 
+                            alt="Beautiful day">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Eres más que una amiga, eres familia</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="600">
+                    <div class="photo-container">
+                        <img src="img/Imagen 6.jpeg" 
+                            alt="Romantic moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">La vida es mejor contigo</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">💝</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Seccion del mensaje del cumpleaños-->
+    <section class="message-section" id="message">
+        <div class="container">
+            <div class="message-card">
+                <h2 class="message-title">Un mensaje especial para ti</h2>
+                <div class="message-content">
+                    <p class="message-text fade-in-text">
+                        En este día tan especial, quiero que sepas lo increíble que eres.
+                        Tu alegría ilumina todo y tu forma de ser hace que cada momento sea único.
+                        Eres una persona muy especial y alguien que siempre vale la pena celebrar.
+                    </p>
+                    <p class="message-signature fade-in-text">
+                        ¡Feliz cumpleaños!
+                        Que este año esté lleno de momentos bonitos, risas y todo lo que te haga feliz 💖
+                    </p>
+                </div>
+                <div class="message-hearts">
+                    <span class="heart-animation">❤️</span>
+                    <span class="heart-animation">💗</span>
+                    <span class="heart-animation">💕</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
